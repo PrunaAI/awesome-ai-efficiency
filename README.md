@@ -100,6 +100,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 - **[FlashLib](https://github.com/FlashML-org/flashlib)**: Fast and memory-efficient classical machine learning operators.
 - **[Mage](https://github.com/microsoft/Mage)**: A lightweight 4B multimodal model family for efficient visual understanding and generation.
 - **[ltx2-simple-optims](https://github.com/sayakpaul/ltx2-simple-optims)**: Simple optimizations for LTX2.3, including a custom QK-Norm-RoPE kernel.
+- **[ReMynd](https://remyndai.com)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
